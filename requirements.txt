@@ -1,0 +1,6 @@
+# predict.py and prepare_user_historical_info.py use only the Python 3 standard library.
+# The coefficients in predict.py were fitted with these packages (training only):
+numpy
+pandas
+scikit-learn
+scipy
